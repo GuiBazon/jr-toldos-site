@@ -376,6 +376,66 @@ a:focus-visible {
   margin-bottom: -1px;
 }
 
+.quote-inner {
+  display: grid;
+  grid-template-columns: minmax(0, .84fr) minmax(0, 1.16fr);
+  align-items: start;
+  gap: clamp(1rem, 5vw, 4.25rem);
+}
+
+.quote-intro p {
+  max-width: 38ch;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.7vw, 1.18rem);
+}
+
+.quote-direct {
+  justify-content: flex-start;
+  margin-top: .55rem;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.quote-form:not([hidden]) {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 2.5vw, 1.65rem);
+  border: 1px solid var(--line);
+  border-radius: .65rem;
+  background: var(--cream);
+}
+
+.form-field {
+  display: grid;
+  gap: .35rem;
+  min-width: 0;
+  font-weight: 800;
+}
+
+.form-field :is(input, select) {
+  width: 100%;
+  min-height: 2.9rem;
+  padding: .5rem .7rem;
+  border: 1px solid #798797;
+  border-radius: .4rem;
+  background: var(--paper);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 500;
+}
+
+.form-field :is(input, select):focus-visible,
+.quote-form button:focus-visible {
+  outline: 3px solid #156ec5;
+  outline-offset: 3px;
+}
+
+.quote-form button {
+  cursor: pointer;
+  font: inherit;
+  font-weight: 800;
+}
+
 .faq-inner {
   max-width: 58rem;
 }
@@ -551,6 +611,7 @@ a:focus-visible {
   .about-inner { grid-template-columns: 1fr; gap: 0; }
   .about-copy { padding-bottom: 0; }
   .about-art { width: min(95%, 24rem); justify-self: end; }
+  .quote-inner { grid-template-columns: 1fr; }
 
   .contact-inner {
     grid-template-columns: auto 1fr;

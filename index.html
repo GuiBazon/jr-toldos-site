@@ -9,6 +9,7 @@
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./fotos.js" defer></script>
+  <script src="./orcamento.js" defer></script>
 </head>
 <body id="home">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
@@ -29,8 +30,8 @@
         </ul>
       </nav>
 
-      <a class="button button-outline header-contact" href="https://wa.me/5516991244837?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento pelo WhatsApp (abre em outra aba)">
-        Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+      <a class="button button-outline header-contact" href="#orcamento">
+        Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg>
       </a>
     </div>
   </header>
@@ -42,8 +43,8 @@
           <h1 id="titulo">Toldos e coberturas. <span>Proteção<br>sob medida.</span></h1>
           <p>Toldos fixos, toldos cortina e coberturas para casas e comércios em Franca–SP e região.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="https://wa.me/5516991244837?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento pelo WhatsApp (abre em outra aba)">
-              Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+            <a class="button button-primary" href="#orcamento">
+              Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg>
             </a>
             <a class="secondary-link" href="#servicos">
               Ver serviços <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg>
@@ -114,7 +115,43 @@
       </div>
     </section>
 
-    <section class="section" id="duvidas" aria-labelledby="titulo-duvidas">
+    <section class="section quote" id="orcamento" aria-labelledby="titulo-orcamento">
+      <div class="wrap">
+        <h2 class="section-heading" id="titulo-orcamento">Peça um orçamento</h2>
+        <div class="quote-inner">
+          <div class="quote-intro">
+            <p>Com uma foto do local e as medidas aproximadas, a JR consegue passar um pré-orçamento. Anexe a foto quando abrir a conversa no WhatsApp.</p>
+            <a class="secondary-link quote-direct" id="whatsapp-direto" href="https://wa.me/5516991244837?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento.">
+              Conversar direto no WhatsApp <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+            </a>
+          </div>
+          <form class="quote-form" id="form-orcamento" hidden>
+            <label class="form-field">
+              Tipo de serviço
+              <select name="servico">
+                <option>Ainda não sei qual preciso</option>
+                <option>Toldo fixo</option>
+                <option>Toldo cortina</option>
+                <option>Cobertura</option>
+              </select>
+            </label>
+            <label class="form-field">
+              Cidade da instalação
+              <input name="cidade" type="text" required maxlength="100" autocomplete="address-level2" placeholder="Ex.: Franca">
+            </label>
+            <label class="form-field">
+              Medidas aproximadas (opcional)
+              <input name="medidas" type="text" maxlength="160" placeholder="Ex.: 3 m de largura por 2 m de avanço">
+            </label>
+            <button class="button button-primary" type="submit">
+              Abrir WhatsApp <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-warm" id="duvidas" aria-labelledby="titulo-duvidas">
       <div class="wrap faq-inner">
         <h2 class="section-heading" id="titulo-duvidas">Dúvidas frequentes</h2>
         <div class="faq-list">
@@ -137,8 +174,8 @@
     <section class="contact" id="contato" aria-labelledby="titulo-contato">
       <div class="wrap contact-inner">
         <h2 id="titulo-contato">Vamos conversar sobre seu projeto?</h2>
-        <a class="button button-outline" href="https://wa.me/5516991244837?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento." target="_blank" rel="noopener noreferrer" aria-label="Pedir orçamento pelo WhatsApp (abre em outra aba)">
-          Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+        <a class="button button-outline" href="#orcamento">
+          Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#cima"/></svg>
         </a>
         <a class="secondary-link" href="https://www.instagram.com/toldos_jr_coberturas/" target="_blank" rel="noopener noreferrer" aria-label="JR Toldos e Coberturas no Instagram (abre em outra aba)">
           <svg class="instagram" aria-hidden="true"><use href="./assets/icones.svg#instagram"/></svg> Instagram

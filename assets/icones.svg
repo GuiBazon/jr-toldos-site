@@ -5,6 +5,9 @@
   <symbol id="baixo" viewBox="0 0 24 24">
     <path d="M12 4v15m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
   </symbol>
+  <symbol id="cima" viewBox="0 0 24 24">
+    <path d="M12 20V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
   <symbol id="instagram" viewBox="0 0 24 24">
     <g fill="none" stroke="currentColor" stroke-width="1.75">
       <rect x="3" y="3" width="18" height="18" rx="5"/>
