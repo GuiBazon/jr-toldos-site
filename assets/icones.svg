@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="diagonal" viewBox="0 0 24 24">
+    <path d="M5 19 19 5M8 5h11v11" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="baixo" viewBox="0 0 24 24">
+    <path d="M12 4v15m-6-6 6 6 6-6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="cima" viewBox="0 0 24 24">
+    <path d="M12 20V5m-6 6 6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="instagram" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.75">
+      <rect x="3" y="3" width="18" height="18" rx="5"/>
+      <circle cx="12" cy="12" r="4"/>
+    </g>
+    <circle cx="17" cy="7" r="1" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="fixo" viewBox="0 0 280 140">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="1.7" d="M17 17 215 48l49 48-191-25Zm0 0v81h7V25m49 46 191 25v7L73 78Zm-49 16 44-19m-44 25 49-23m128 17v32h6v-31m0 23 37-18m-37 24 45-23"/>
+      <path opacity=".57" d="m53 23 56 53m-16-47 56 52m-17-46 56 52m-15-46 55 51"/>
+    </g>
+  </symbol>
+
+  <symbol id="cortina" viewBox="0 0 280 140">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="1.7" d="M31 12 248 42c8 1 8 14 0 14L31 27m0-15c-8-1-8 14 0 15s8-14 0-15Zm-9 1-7-1v24l7 1ZM35 28v87m211-59v76m-214-17 216 17c5 0 5 8 0 8L32 123c-5 0-5-8 0-8Z" transform="translate(0 -4)"/>
+      <path opacity=".55" d="m74 67 27-24m-27 43 48-40m38 57 36-32m-22 36 32-27m-174 47 217 16" transform="translate(0 -4)"/>
+    </g>
+  </symbol>
+
+  <symbol id="cobertura" viewBox="0 0 280 140">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="1.7" d="M12 79 175 12l92 51-163 67Zm0 0v7l92 52 163-67v-8m-163 67v8m-84-48v46m6-43v43m64-6v6m160-59v59m-6-56v56M34 79l141-58 72 42-143 59Z"/>
+      <path opacity=".64" d="m72 101 141-58m-108 76 140-59M88 57l72 41m-24-60 73 41M54 69l73 42m-99-25 77 43"/>
+    </g>
+  </symbol>
+
+  <symbol id="fachada" viewBox="0 0 280 140">
+    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <path stroke-width="1.1" d="M14 101 64 65l201-45-35 44Zm0 0v8l216-37v-8m0 8 35-44v-8M64 65V48l201-44v16M90 96v43m-4-41v41m91-56v56m-5-56v56m58-66v66m-5-65v65m40-111v111m-199-38v38"/>
+      <path opacity=".45" d="m100 130 36-31m-29 33 15-13m68 8 23-21m-19 22 13-12m-66-28v51m-5-50v50m109-84v84M0 139h280"/>
+    </g>
+  </symbol>
+</svg>
