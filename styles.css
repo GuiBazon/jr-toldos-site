@@ -376,6 +376,53 @@ a:focus-visible {
   margin-bottom: -1px;
 }
 
+.faq-inner {
+  max-width: 58rem;
+}
+
+.faq-list {
+  border-bottom: 1px solid var(--line);
+}
+
+.faq-list details {
+  border-top: 1px solid var(--line);
+}
+
+.faq-list summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem .15rem;
+  cursor: pointer;
+  font-weight: 800;
+}
+
+.faq-list summary::-webkit-details-marker { display: none; }
+
+.faq-list summary::after {
+  content: "";
+  flex: 0 0 .57rem;
+  height: .57rem;
+  margin-right: .35rem;
+  border-right: 2px solid var(--red);
+  border-bottom: 2px solid var(--red);
+  transform: rotate(45deg);
+}
+
+.faq-list details[open] summary::after { transform: rotate(225deg); }
+
+.faq-list summary:focus-visible {
+  outline: 3px solid #156ec5;
+  outline-offset: 3px;
+}
+
+.faq-list p {
+  max-width: 64ch;
+  padding: 0 1.8rem 1.2rem .15rem;
+  color: var(--muted);
+}
+
 .contact {
   padding-block: clamp(1.5rem, 3vw, 2.4rem);
   background: var(--red);
@@ -455,7 +502,7 @@ a:focus-visible {
     border-top: 1px solid #344558;
   }
 
-  .nav-links { justify-content: space-between; }
+  .nav-links { justify-content: space-between; gap: .45rem; }
 
   .nav-links a {
     min-height: 2.75rem;
