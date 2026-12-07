@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 590 490" fill="none">
+  <defs>
+    <pattern id="tecido" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(43)">
+      <path d="M0 0v8" stroke="#829bb5" stroke-width=".55" opacity=".8"/>
+    </pattern>
+    <pattern id="borda" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 0v5" stroke="#7894b1" stroke-width=".45" opacity=".6"/>
+    </pattern>
+  </defs>
+  <g stroke="#f15443" stroke-width="1.05" opacity=".93">
+    <path d="M43 139h170L559 43M63 126v310m-19-13h197M559 39v429m-20-15h33M57 145l13-13m-13 297 13-13M552 48l14-6m-13 405 13 12"/>
+    <path d="M205 141a150 150 0 0 0-146 166m96 115a154 154 0 0 1-89-81" stroke-dasharray="6 5"/>
+  </g>
+  <g stroke="#dfebf7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M162 51v26l192-75M162 77l38 5m-20 0v26l280-106M180 108l37 3m-4 3v45m0 193v132" stroke-width="1.25"/>
+    <path d="M506 191v237M258 444l310 15-17-16-293-13Zm15-12 1-100m253-123v232m-239-12v-96m223 95V222m-103 203V242m10 182V240m-130 172 121 6m10 1 93 4m-94-171 94-21m-223 194 223 6m16 13v9m24-9v12" stroke-width="1.2"/>
+    <path d="m330 396 50-61m-17 24 25-30m54 42 48-62m-38 29 43-56" stroke="#8ca7c3" stroke-width=".9"/>
+    <path d="M198 176 513 92 370 247 64 303Z" fill="#14283d" stroke-width="2.6"/>
+    <path d="M198 176 513 92 370 247 64 303Z" fill="url(#tecido)" stroke-width="1.5"/>
+    <path d="m68 299 300-62L510 98m-442 206 301-57 10 5-311 59Zm309-52 134-134 14-32m-147 162 129-111 27-26" stroke-width="2"/>
+    <path d="m67 310 308-57v45c-3 10-13 14-28 14-12-1-16-6-26-3-8 2-13 10-23 11-13 2-19-8-29-6-12 1-16 11-27 13-12 2-18-7-30-5-11 2-14 11-26 13-12 2-18-6-29-4-10 2-13 11-26 13-12 2-17-7-28-5-10 2-17 10-26 10-8 1-13-1-12-7Z" fill="#102236" stroke-width="2.6"/>
+    <path d="m67 310 308-57v45c-3 10-13 14-28 14-12-1-16-6-26-3-8 2-13 10-23 11-13 2-19-8-29-6-12 1-16 11-27 13-12 2-18-7-30-5-11 2-14 11-26 13-12 2-18-6-29-4-10 2-13 11-26 13-12 2-17-7-28-5-10 2-17 10-26 10-8 1-13-1-12-7Z" fill="url(#borda)" stroke="none"/>
+    <path d="m209 169 306-82 8 8-316 85m-10 1c-3-11 2-17 12-18l18-2m-26 16c0-5 3-7 8-8" stroke-width="1.8"/>
+    <path d="M521 84c-14 4-11 29 1 37l12 2m-13-39 14-3 14 5v68l-17 5-7-12v-20m10-46c-14 5-12 33 0 40l1 30 13 3" fill="#122338" stroke-width="1.8"/>
+    <ellipse cx="376" cy="250" rx="6.5" ry="8.3" fill="#14283d" stroke-width="1.7" transform="rotate(18 376 250)"/>
+    <path d="m375 246-2 7m164-158h1m-1 18h1m3 29h1" stroke-width="2.8"/>
+  </g>
+</svg>
