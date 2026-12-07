@@ -5,12 +5,13 @@ Site da JR Toldos e Coberturas, de Franca–SP. A página usa HTML, CSS e JavaSc
 ## Adicionar as fotos
 
 1. Coloque as fotos em `imgs/projetos/`. Prefira arquivos WebP ou JPG com nomes sem espaços, como `toldo-fixo.jpg`.
-2. Em [fotos.js](fotos.js), preencha `src` com o caminho da foto e `alt` com uma descrição curta do que aparece na imagem. Exemplo para o primeiro espaço:
+2. Em [fotos.js](fotos.js), preencha `src` com o caminho da foto e `alt` com uma descrição curta do que aparece na imagem. Em `legenda`, conte o que foi instalado e qual necessidade o projeto atendeu. A legenda é opcional. Exemplo para o primeiro espaço:
 
    ```js
    "foto-toldo-fixo": {
      src: "./imgs/projetos/toldo-fixo.jpg",
      alt: "Toldo fixo instalado na entrada de uma casa",
+     legenda: "Toldo fixo para proteger a porta de entrada da chuva.",
    },
    ```
 

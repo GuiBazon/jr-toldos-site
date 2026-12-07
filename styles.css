@@ -296,6 +296,8 @@ a:focus-visible {
   margin-block-end: .7rem;
 }
 
+.project-card figure { margin: 0; }
+
 .service-card h3,
 .project-card h3 {
   font-size: clamp(1.18rem, 2.25vw, 1.65rem);
@@ -320,6 +322,12 @@ a:focus-visible {
 .project-card h3 {
   margin-top: .7rem;
   font-size: 1.12rem;
+}
+
+.project-caption {
+  color: var(--muted);
+  margin-top: .35rem;
+  line-height: 1.5;
 }
 
 .project-media {
