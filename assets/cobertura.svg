@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 126" fill="none">
+  <defs>
+    <pattern id="placa" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(37)">
+      <rect width="4" height="4" fill="#fff6ef"/>
+      <path stroke="#ed5346" stroke-width="1" d="M0 0v4"/>
+    </pattern>
+  </defs>
+  <g stroke="#102639" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M26 51v55m5-52v52m70-11v23m6-23v23m102-45v42m5-43v43M136 16v79m5-79v79"/>
+    <path fill="url(#placa)" d="m12 47 128-37 88 43-128 38Z"/>
+    <path fill="#fff" d="m12 47 88 44 128-38v6L100 97 12 53Zm4 0 123-35 84 41-122 36Zm9 1 76 37 112-33-74-36Z" fill-rule="evenodd"/>
+    <path fill="#fff" d="m61 38 74 36 5-1-75-36zm37-11 75 36 5-1-75-36zM60 65l115-33 4 2L65 68z"/>
+    <path d="M100 91v6m-88-50 128-37 88 43m-87-42v6"/>
+  </g>
+</svg>

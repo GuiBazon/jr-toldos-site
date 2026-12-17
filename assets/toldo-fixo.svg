@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 126" fill="none">
+  <defs>
+    <pattern id="lona" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+      <rect width="4" height="4" fill="#fff6ef"/>
+      <path stroke="#ed5346" stroke-width="1" d="M0 0v4"/>
+    </pattern>
+  </defs>
+  <g stroke="#102639" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round">
+    <path d="m21 13 158 18v85h-5V36L25 20v81h-5z"/>
+    <path d="m24 90 43-25m-43 31 48-28m107 39 40-27m-40 33 45-30"/>
+    <path d="M20 13 179 31l46 54L67 67z" fill="url(#lona)" stroke="#c8362d"/>
+    <path d="M20 13 179 31l2 4L22 17zm47 54 158 18v6L67 73z" fill="#fff"/>
+    <path d="m20 16 47 56m-41-54 42 49m110-35 47 53"/>
+    <path d="M70 24 115 72m12-43 45 50" stroke="#df5845" stroke-width=".85"/>
+  </g>
+</svg>

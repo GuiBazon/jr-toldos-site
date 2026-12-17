@@ -4,10 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="JR Toldos e Coberturas em Franca–SP. Instalação de toldos fixos, toldos cortina e coberturas sob medida para casas e comércios.">
-  <meta name="theme-color" content="#0c1727">
+  <meta name="theme-color" content="#0b1f30">
   <title>JR Toldos e Coberturas | Franca–SP</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/montserrat.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="./styles.css">
+  <script src="./menu.js" defer></script>
   <script src="./fotos.js" defer></script>
   <script src="./orcamento.js" defer></script>
 </head>
@@ -17,21 +19,25 @@
   <header class="site-header">
     <div class="wrap header-inner">
       <a class="brand" href="#home" aria-label="JR Toldos e Coberturas, início">
-        <span class="brand-mark" aria-hidden="true">JR</span>
-        <span class="brand-name" aria-hidden="true">JR Toldos <small>e Coberturas</small></span>
+        <img src="./assets/marca.svg" alt="" width="69" height="51">
+        <span>JR Toldos <small>e Coberturas</small></span>
       </a>
-
-      <nav aria-label="Navegação principal">
-        <ul class="nav-links">
-          <li><a href="#servicos">Serviços</a></li>
-          <li><a href="#projetos">Projetos</a></li>
-          <li><a href="#sobre">Sobre</a></li>
-          <li><a href="#duvidas">Dúvidas</a></li>
-        </ul>
+      <button class="menu-toggle" type="button" aria-controls="navegacao" aria-expanded="false" hidden>
+        <span class="sr-only">Menu</span>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="24" height="24">
+          <path d="M2 5h20M2 12h20M2 19h20"/>
+          <path d="m4 4 16 16M4 20 20 4"/>
+        </svg>
+      </button>
+      <nav id="navegacao" aria-label="Navegação principal">
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Atendimento</a>
+        <a href="#duvidas">Dúvidas</a>
       </nav>
-
-      <a class="button button-outline header-contact" href="#orcamento">
-        Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg>
+      <a class="button header-contact" href="https://wa.me/5516991244837?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento." aria-label="WhatsApp da JR Toldos">
+        <svg class="icon" aria-hidden="true"><use href="./assets/icones.svg#whatsapp"/></svg>
+        <span>WhatsApp</span> <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
       </a>
     </div>
   </header>
@@ -40,39 +46,54 @@
     <section class="hero" aria-labelledby="titulo">
       <div class="wrap hero-inner">
         <div class="hero-copy">
-          <h1 id="titulo">Toldos e coberturas. <span>Proteção<br>sob medida.</span></h1>
-          <p>Toldos fixos, toldos cortina e coberturas para casas e comércios em Franca–SP e região.</p>
+          <h1 id="titulo">Toldos e<br> coberturas <span>sob medida.</span></h1>
+          <p>Instalação em casas e comércios de Franca e região, em um raio de até 100 km.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#orcamento">
-              Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg>
+              Pedir orçamento <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
             </a>
-            <a class="secondary-link" href="#servicos">
-              Ver serviços <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg>
+            <a class="text-link" href="#servicos">
+              <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#baixo"/></svg> Ver serviços
             </a>
           </div>
         </div>
-        <img class="hero-art" src="./assets/toldo-tecnico.svg" width="590" height="490" alt="" fetchpriority="high">
+        <img class="hero-art" src="./assets/toldo-fachada.webp"
+          srcset="./assets/toldo-fachada-780.webp 780w, ./assets/toldo-fachada.webp 1440w"
+          sizes="(max-width: 700px) 100vw, (max-width: 1400px) 57vw, 800px"
+          width="1440" height="960" alt="" fetchpriority="high">
       </div>
     </section>
 
-    <section class="section section-warm" id="servicos" aria-labelledby="titulo-servicos">
+    <section class="section" id="servicos" aria-labelledby="titulo-servicos">
       <div class="wrap">
-        <h2 class="section-heading" id="titulo-servicos">O que instalamos</h2>
+        <h2 class="section-heading" id="titulo-servicos">Nossos serviços<span>.</span></h2>
         <ul class="service-grid">
-          <li class="service-card">
-            <svg class="service-art" viewBox="0 0 280 140" aria-hidden="true"><use href="./assets/icones.svg#fixo"/></svg>
+          <li>
+            <img src="./assets/toldo-fixo.svg" width="240" height="126" alt="">
             <h3>Toldo fixo</h3>
-            <p>Proteção permanente para entradas, janelas e áreas externas.</p>
+            <p>Protege portas, vitrines e janelas do sol e da chuva com uma estrutura fixa na fachada.</p>
+            <a class="text-link" data-servico="Toldo fixo" href="#orcamento">
+              Pedir orçamento<span class="sr-only"> de toldo fixo</span>
+              <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+            </a>
           </li>
-          <li class="service-card">
-            <svg class="service-art" viewBox="0 0 280 140" aria-hidden="true"><use href="./assets/icones.svg#cortina"/></svg>
+          <li>
+            <img src="./assets/toldo-cortina.svg" width="240" height="126" alt="">
             <h3>Toldo cortina</h3>
-            <p>Proteção ajustável para varandas e áreas abertas, conforme o clima.</p>
+            <p>Baixe a lona para barrar o sol e a chuva lateral na varanda. Enrole para deixar o ar circular.</p>
+            <a class="text-link" data-servico="Toldo cortina" href="#orcamento">
+              Pedir orçamento<span class="sr-only"> de toldo cortina</span>
+              <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+            </a>
           </li>
-          <li class="service-card">
-            <svg class="service-art" viewBox="0 0 280 140" aria-hidden="true"><use href="./assets/icones.svg#cobertura"/></svg>
+          <li>
+            <img src="./assets/cobertura.svg" width="240" height="126" alt="">
             <h3>Coberturas</h3>
-            <p>Policarbonato e estruturas metálicas para garagens e áreas de convivência.</p>
+            <p>Estruturas metálicas e coberturas em policarbonato para garagens, corredores e quintais.</p>
+            <a class="text-link" data-servico="Cobertura" href="#orcamento">
+              Pedir orçamento<span class="sr-only"> de cobertura</span>
+              <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+            </a>
           </li>
         </ul>
       </div>
@@ -137,7 +158,7 @@
           <div class="quote-intro">
             <p>Com uma foto do local e as medidas aproximadas, a JR consegue passar um pré-orçamento. Anexe a foto quando abrir a conversa no WhatsApp.</p>
             <a class="secondary-link quote-direct" id="whatsapp-direto" href="https://wa.me/5516991244837?text=Ol%C3%A1%21%20Quero%20pedir%20um%20or%C3%A7amento.">
-              Conversar direto no WhatsApp <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+              Conversar direto no <span>WhatsApp</span> <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
             </a>
           </div>
           <form class="quote-form" id="form-orcamento" hidden>
@@ -159,7 +180,7 @@
               <input name="medidas" type="text" maxlength="160" placeholder="Ex.: 3 m de largura por 2 m de avanço">
             </label>
             <button class="button button-primary" type="submit">
-              Abrir WhatsApp <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
+              Abrir <span>WhatsApp</span> <svg class="arrow" aria-hidden="true"><use href="./assets/icones.svg#diagonal"/></svg>
             </button>
           </form>
         </div>
@@ -202,8 +223,8 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="brand" href="#home" aria-label="JR Toldos e Coberturas, voltar ao início">
-        <span class="brand-mark" aria-hidden="true">JR</span>
-        <span class="brand-name" aria-hidden="true">JR Toldos <small>e Coberturas</small></span>
+        <img src="./assets/marca.svg" alt="" width="69" height="51">
+        <span>JR Toldos <small>e Coberturas</small></span>
       </a>
       <span class="footer-rule" aria-hidden="true"></span>
       <p>Franca–SP</p>

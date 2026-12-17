@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 126" fill="none">
+  <defs>
+    <pattern id="lona" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(-40)">
+      <rect width="4" height="4" fill="#fff6ef"/>
+      <path stroke="#ed5346" stroke-width="1" d="M0 0v4"/>
+    </pattern>
+  </defs>
+  <g stroke="#102639" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path fill="url(#lona)" d="M50 15 199 35v79L50 97Z"/>
+    <path d="M49 11 201 31c9 2 9 15 0 15L49 26Z" fill="#fff"/>
+    <path stroke-width=".8" d="m49 21 158 21m-158-19 157 21"/>
+    <ellipse cx="47" cy="18.5" rx="5.4" ry="7.5" fill="#f6f5ef"/>
+    <ellipse cx="47" cy="18.5" rx="2.1" ry="3" stroke-width="1"/>
+    <path d="m36 12 6 1v15l-6-1zm8 13v80l-2 4v8h4v-8l-2-4M54 30v55m141-35v60"/>
+    <path fill="#fff" d="M49 94 200 111c4 0 4 7 0 7L49 101c-4 0-4-7 0-7Z"/>
+    <path d="m50 99 151 17" stroke-width=".7"/>
+  </g>
+</svg>
