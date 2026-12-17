@@ -18,13 +18,14 @@ const fotos = {
 
 const galeria = document.getElementById("galeria");
 const ampliacao = document.querySelector(".photo-dialog");
-const fotoAmpliada = ampliacao.querySelector("img");
 const legendaAmpliada = ampliacao.querySelector("figcaption");
+const fotoAmpliada = new Image();
 
 function exibirFoto(foto, legenda) {
   fotoAmpliada.src = foto.src;
   fotoAmpliada.alt = foto.alt;
   legendaAmpliada.textContent = legenda;
+  legendaAmpliada.before(fotoAmpliada);
   ampliacao.showModal();
 }
 
