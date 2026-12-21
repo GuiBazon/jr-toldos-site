@@ -5,18 +5,22 @@ Site da JR Toldos e Coberturas, de Franca–SP. A página usa HTML, CSS e JavaSc
 ## Adicionar as fotos
 
 1. Coloque as fotos em `imgs/projetos/`. Prefira arquivos WebP ou JPG com nomes sem espaços, como `toldo-fixo.jpg`.
-2. Em [fotos.js](fotos.js), preencha `src` com o caminho da foto e `alt` com uma descrição curta do que aparece na imagem. Em `legenda`, conte o que foi instalado e qual necessidade o projeto atendeu. A legenda é opcional. Exemplo para um novo projeto de toldo fixo:
+2. Em [index.html](index.html), procure `id="galeria"` e adicione um bloco `<figure>` para cada projeto. Use o caminho da foto em `href` e em `src` e descreva a imagem em `alt`. A legenda é opcional. Por exemplo:
 
-   ```js
-   "toldo-da-entrada": {
-     src: "./imgs/projetos/toldo-fixo.jpg",
-     alt: "Toldo fixo instalado na entrada de uma casa",
-     legenda: "Toldo fixo para proteger a porta de entrada da chuva.",
-   },
+   ```html
+   <figure>
+     <a class="project-media" href="./imgs/projetos/toldo-fixo.jpg"
+        aria-label="Ver foto. Toldo fixo instalado na entrada de uma casa">
+       <img src="./imgs/projetos/toldo-fixo.jpg"
+            alt="Toldo fixo instalado na entrada de uma casa"
+            loading="lazy" decoding="async">
+     </a>
+     <figcaption>Toldo fixo para proteger a porta de entrada da chuva.</figcaption>
+   </figure>
    ```
 
-3. Preencha uma entrada vazia ou adicione outra com um nome único. Os campos `foto-toldo-cortina` e `foto-cobertura` já estão reservados. Uma entrada sem arquivo ou com um caminho inválido fica oculta.
-4. Para mudar o recorte de uma foto na página, use `posicao: "50% 15%"` no mesmo bloco. O primeiro valor ajusta a posição horizontal e o segundo, a vertical. O visitante pode tocar para ver a foto inteira.
+3. Para mudar o recorte na página, acrescente `style="object-position: 50% 15%"` à tag `<img>`. O primeiro valor ajusta a posição horizontal e o segundo, a vertical. O visitante pode abrir a foto inteira.
+4. Confira se os caminhos apontam para arquivos existentes. Se uma foto não carregar, o site oculta o respectivo projeto quando o JavaScript está disponível.
 
 ## Visualizar localmente
 
