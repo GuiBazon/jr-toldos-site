@@ -19,4 +19,8 @@
     </g>
     <circle cx="17" cy="7" r="1" fill="currentColor"/>
   </symbol>
+  <symbol id="localizacao" viewBox="0 0 24 24">
+    <path d="M12 21s7-6.1 7-12a7 7 0 1 0-14 0c0 5.9 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+    <circle cx="12" cy="9" r="2.4" fill="none" stroke="currentColor" stroke-width="1.75"/>
+  </symbol>
 </svg>
